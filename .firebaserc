@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "default": "printforge-prod",
+    "staging": "printforge-staging",
+    "dev": "printforge-dev"
+  }
+}
